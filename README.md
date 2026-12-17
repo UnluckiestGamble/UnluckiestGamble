@@ -73,8 +73,10 @@
 <details>
 <summary>🪙</summary>
 
-꒰ <a href="https://github.com/pt-ship-nominations">iTrapped MM12</a> ꒱ ꒰ <a href="https://github.com/Ponytowns-rewards">iTrapped Forsaken</a> ꒱ 
-꒰ <a href="https://github.com/pt-of-forsaken">#1 iChance Shipper</a> ꒱　 　　　　꒰ <a href="https://github.com/pt-hall-of-media">iTrapped MM12 + #1 MM12 & iTrapped Fan</a> ꒱ ꒰ <a href="https://github.com/pt-fandom"> Nikolai & Caleb244</a> ꒱
+<img width="875" height="300" alt="Screenshot 2026-12-17 181124" src="https://github.com/user-attachments/assets/cd4134b1-f647-429a-b710-7304d54fe57f" />
+
+By : ꒰ <a href="https://github.com/pt-hall-of-media">PT Hall of media</a> ˶ <a href="https://github.com/pt-ship-nominations"> PT Ship</a> ˶ <a href="https://github.com/pt-of-forsaken">PT of Forsaken</a> ˶ <a href="https://github.com/Ponytowns-rewards"> Ponytown Rewards</a> ˶　
+<a href="https://github.com/pt-fandom"> PT Fandom</a> ˶ <a href="https://github.com/Knox-Event"> Knox Event</a> ˶ <a href="https://github.com/Bunny-town"> Bunny Town</a> ꒱
 
 </details>
 
