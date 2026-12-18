@@ -18,9 +18,9 @@
 <details>
 <summary>𝙿𝚘𝚗𝚢𝚝𝚘𝚠𝚗 𝚂𝚝𝚞𝚏𝚏 & 𝙱𝚈𝙸</summary>
   
-<sub/> ✰ I love cuddles, cuddle piles, and hiding or being hidden! C+H is always encouraged and open to everybody. I also love talking and interacting, so please don't be shy to say hi even if I'm with friends! Coming to match skins or ships don't matter as long as it's not dark etc. <sub>
+<sub/> ✰ I love cuddles, cuddle piles, and hiding or being hidden! C+H is always encouraged and open to everybody. I also love talking and interacting, so please don't be shy to say hi even if i'm already with friends! Sitting with me to match skins or ships are completely fine as well! <sub>
   
-<sub/> ✰ If my name has DNIUF/DNIUC/whoevers name/SELECT INT, I won't be interacting outside of what's written in my status. During that, C+H is okay but not encouraged unless I've approach first or we're already in cuddles beforehand. DNI means exactly what it states (typically no exceptions). If it's in my name, please leave me alone or you'll be blocked/ignored. Same for DNIUID; I'll approach when needed. <sub>
+<sub/> ✰ C+H is okay but not encourage when my name has DNIUF / DNIUC / SELECT INT. <sub>
 
 <sub/> ✰ I'm really good at tabbing in, so if I don't respond to whispers or disappear and don't come back I am very likely asleep.. <sub>
 
@@ -35,9 +35,9 @@
   
 <sub/> ✰ ɪᴛʀᴀᴘᴘᴇᴅ ` ᴋɪɴ [ ᴀʟʟ ᴠᴇʀꜱɪᴏɴꜱ; ᴇxᴄʟᴜᴅɪɴɢ ꜰᴏʀꜱᴀᴋᴇɴ ] — ᴅᴏᴜʙʟᴇꜱ ᴅɴɪᴜɪᴅ/ᴅɴɪᴜꜰ + ᴀɪᴡᴄ <sub>
 
-<sub/> ✰ ᴄʜᴀɴᴄᴇ ` ᴋɪɴ [ ꜰᴏʀꜱᴀᴋᴇɴ ] <sub>
+<sub/> ✰ ᴄʜᴀɴᴄᴇ ` ᴋɪɴ [ ꜰᴏʀꜱᴀᴋᴇɴ ] — ᴅᴏᴜʙʟᴇꜱ ᴇɴᴄᴏᴜʀᴀɢᴇᴅ! <sub>
 
-<sub/> ✰ ɪɴᴠɪꜱɪʙʟᴇ ᴋɴɪɢʜᴛ | ᴡᴇᴍᴍʙᴜ ` ᴋɪɴ [ ᴜɴꜱᴛᴀʙʟᴇ ᴜɴɪᴠᴇʀꜱᴇ ] — ᴡᴇᴍᴍʙᴜ ᴅʙʟꜱ ᴀʀᴇ ᴏᴋᴀʏ, ɪɴᴠɪꜱ ᴋɴɪɢʜᴛ ᴅʙʟꜱ+ᴄᴏꜱ ᴅɴɪ. <sub>
+<sub/> ✰ ᴡᴇᴍᴍʙᴜ (ɪɴᴠɪꜱɪʙʟᴇ ᴋɴɪɢʜᴛ) ` ᴋɪɴ [ ᴜɴꜱᴛᴀʙʟᴇ ᴜɴɪᴠᴇʀꜱᴇ ] — ᴡᴇᴍᴍʙᴜ ᴅᴏᴜʙʟᴇꜱ ᴀʀᴇ ᴏᴋᴀʏ, ʙᴜᴛ ɪɴᴠɪꜱ ᴋɴɪɢʜᴛ ᴅʙʟꜱ+ᴄᴏꜱ ᴅɴɪ. <sub>
 
 <sub/> ✰ ᴘʟᴀʏᴇʀ ` ᴋɪɴ [ ʙʟᴏᴄᴋᴛᴀʟᴇꜱ ] <sub>
 
@@ -45,18 +45,22 @@
 
 <sub/> ✰ ʀᴀɴᴘᴏ ` ᴄ'ʟɪɴᴋ [ ʙᴜɴɢᴏᴜ ꜱᴛʀᴀʏ ᴅᴏɢꜱ ] <sub>
 
-<sub/> ✰ ᴡᴀᴛᴄʜᴇʀ ɢʀɪᴀɴ ` ᴄ'ʟɪɴᴋ [ ʟɪꜰᴇꜱᴇʀɪᴇꜱ? ] <sub>
+<sub/> ✰ ᴡᴀᴛᴄʜᴇʀ ɢʀɪᴀɴ ` ᴄ'ʟɪɴᴋ [ ʟɪꜰᴇꜱᴇʀɪᴇꜱ ] <sub>
 
 <sub/> ✰ ᴛᴜʙʙᴏ & ᴘʀᴜᴘʟᴇᴅ ` ᴋɪɴ [ ᴅꜱᴍᴘ ] <sub>
 
-<sub/> Besides the 2 mentioned, doubles are okay/free to int! Lowky always questioning more and this list won't alway be updated, but the pony's name will always say whats up to date likely. <sub>
+<sub/> Besides the 2 mentioned, doubles are okay/free to int! Lowky always questioning more and this list won't always be updated, but the pony's name will always say whats up to date likely. <sub>
+
+<sub/> Also have a bunch of synpaths but they won't be listed. <sub>
+
+<sub/> I tend to block doubles of kins I hate having doubles with! Please respect that. <sub>
 
 </details>
 
 <details>
 <summary>𝙲𝚘𝚖𝚏𝚘𝚛𝚝 𝙲𝚑𝚊𝚛𝚊𝚌𝚝𝚎𝚛𝚜</summary>
 
-✰ ᴛʜᴇ ꜰʟᴀɢꜱ ` ꜰᴀᴍɪʟɪᴀʟ ʏᴜᴍᴇ [ ʙᴜɴɢᴏᴜ ꜱᴛʀᴀʏ ᴅᴏɢꜱ ]
+✰ ᴛʜᴇ ꜰʟᴀɢꜱ & ᴅᴇᴛᴇᴄᴛɪᴠᴇ ᴍᴜʀᴀꜱᴇ ` ꜰᴀᴍɪʟɪᴀʟ ʏᴜᴍᴇ [ ʙᴜɴɢᴏᴜ ꜱᴛʀᴀʏ ᴅᴏɢꜱ ]
 
 ✰ ɴɪᴋᴏʟᴀɪ [ ʙᴜɴɢᴏᴜ ꜱᴛʀᴀʏ ᴅᴏɢꜱ ]
   
